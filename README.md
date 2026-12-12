@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm N Sravan Kumar 👋</h1>
+<h1 align="center">Hi, I'm Sravan Kumar 👋</h1>
 <h3 align="center">Python Backend Developer & AI Engineer · Building LLM systems with LangGraph agents, hybrid RAG and FastAPI</h3>
 
 <p align="center">
